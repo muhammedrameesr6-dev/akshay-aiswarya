@@ -1245,6 +1245,56 @@ main section {
   border: 1px solid rgba(184, 134, 11, 0.3); /* gold border */
 }
 
+.cover-card--minimal {
+  background: linear-gradient(180deg, #fffaf0 0%, #f9eed9 100%);
+  border: 1px solid var(--gold);
+  outline: 1px solid rgba(184, 134, 11, 0.35);
+  outline-offset: -10px;
+  border-radius: 16px;
+  padding: 52px 32px 44px;
+  text-align: center;
+  box-shadow: 0 24px 60px rgba(66, 15, 24, 0.2);
+}
+
+.cover-eyebrow {
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 0 0 18px;
+}
+
+.cover-names {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 5vw, 2.75rem);
+  font-weight: 600;
+  color: var(--maroon-deep);
+  line-height: 1.25;
+  margin: 0 0 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.cover-amp {
+  font-family: var(--font-verse);
+  font-style: italic;
+  font-size: 1.4rem;
+  color: var(--gold);
+  font-weight: 400;
+}
+
+.cover-date {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--maroon-soft);
+  margin: 0 0 14px;
+}
+
 .cover-card .btn-open-invitation {
   position: static;
   transform: none;
